@@ -130,3 +130,7 @@ curl -F "file=@/path/to/seating.xlsx" http://127.0.0.1:5000/upload
 
 curl -H "Content-Type: application/json" -d '{"data_id":"1","pattern":"snake"}' http://127.0.0.1:5000/calculate
 ```
+
+---
+
+Portfolio: [amitverma.dev](https://www.amitverma.dev/)
